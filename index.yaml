@@ -3,7 +3,7 @@ entries:
   argocd-agent-addon:
   - apiVersion: v2
     appVersion: 0.30.0
-    created: "2026-12-17T21:52:23.905586907Z"
+    created: "2026-12-18T01:15:43.181751772Z"
     description: Argo CD Agent Add-on for Open Cluster Management (Advanced Pull Model)
     digest: cd2a6838fda6883366a9ec75a74adfad070ee2339f16d21098755220b1517991
     name: argocd-agent-addon
@@ -13,7 +13,7 @@ entries:
     version: 0.30.0
   - apiVersion: v2
     appVersion: 0.29.0
-    created: "2026-12-17T21:52:23.891761026Z"
+    created: "2026-12-18T01:15:43.172290212Z"
     description: Argo CD Agent Add-on for Open Cluster Management (Advanced Pull Model)
     digest: 9852ba4cabdc8cc6f2188ce5be9823816d38916898921490b2f63848db1787bf
     name: argocd-agent-addon
@@ -23,7 +23,7 @@ entries:
     version: 0.29.0
   - apiVersion: v2
     appVersion: 0.28.1
-    created: "2026-12-17T21:52:23.880622739Z"
+    created: "2026-12-18T01:15:43.163324919Z"
     description: Argo CD Agent Add-on for Open Cluster Management (Advanced Pull Model)
     digest: ec52c91134f568fa4279796effce42e1fc1c5cb6e2f5d956dfb85fd0a79fa2eb
     name: argocd-agent-addon
@@ -33,7 +33,7 @@ entries:
     version: 0.28.1
   - apiVersion: v2
     appVersion: 0.28.0
-    created: "2026-12-17T21:52:23.871376118Z"
+    created: "2026-12-18T01:15:43.152769607Z"
     description: Argo CD Agent Add-on for Open Cluster Management (Advanced Pull Model)
     digest: 3cf17c751422a1f12faedeac059975efba0dc678b658cac11cd7cc157fe1132c
     name: argocd-agent-addon
@@ -43,7 +43,7 @@ entries:
     version: 0.28.0
   - apiVersion: v2
     appVersion: 0.27.0
-    created: "2026-12-17T21:52:23.861654635Z"
+    created: "2026-12-18T01:15:43.142915884Z"
     description: Argo CD Agent Add-on for Open Cluster Management (Advanced Pull Model)
     digest: f2a6315f7fab3fcefbb8d514837316cdaaf2ac0e33d5023984744598bda951af
     name: argocd-agent-addon
@@ -53,7 +53,7 @@ entries:
     version: 0.27.0
   - apiVersion: v2
     appVersion: 0.26.0
-    created: "2026-12-17T21:52:23.85309477Z"
+    created: "2026-12-18T01:15:43.133115489Z"
     description: Argo CD Agent Addon for Open Cluster Management
     digest: fa26c1529a904d8d9795b65982ac849d3e3e6a305f3c29fc378b23801631d274
     name: argocd-agent-addon
@@ -63,7 +63,7 @@ entries:
     version: 0.26.0
   - apiVersion: v2
     appVersion: 0.25.2
-    created: "2026-12-17T21:52:23.844497308Z"
+    created: "2026-12-18T01:15:43.121804508Z"
     description: Argo CD Agent Addon for Open Cluster Management
     digest: 9aa3b76219afb4f09d821626209de21a3176ab22d2fdace0d4cdb19a5aea2f73
     name: argocd-agent-addon
@@ -73,7 +73,7 @@ entries:
     version: 0.25.2
   - apiVersion: v2
     appVersion: 0.25.1
-    created: "2026-12-17T21:52:23.834809124Z"
+    created: "2026-12-18T01:15:43.110634536Z"
     description: Argo CD Agent Addon for Open Cluster Management
     digest: a9e676dccda475f040c54f052dd553caf2618d0a6ec3374f09334791e6c92787
     name: argocd-agent-addon
@@ -83,7 +83,7 @@ entries:
     version: 0.25.1
   - apiVersion: v2
     appVersion: 0.25.0
-    created: "2026-12-17T21:52:23.823548439Z"
+    created: "2026-12-18T01:15:43.094269715Z"
     description: Argo CD Agent Addon for Open Cluster Management
     digest: abe5c11551027c7a46783f23cd9b83e6f5485037342c717d9ba5c7ec9f9d5418
     name: argocd-agent-addon
@@ -94,7 +94,7 @@ entries:
   argocd-pull-integration:
   - apiVersion: v2
     appVersion: 0.30.0
-    created: "2026-12-17T21:52:23.920057468Z"
+    created: "2026-12-18T01:15:43.189161657Z"
     description: Argo CD Pull Integration Add-on for Open Cluster Management (Basic
       Pull Model)
     digest: aceddd056cec07058aa69f160906eeaa948a1282c45a44d8a5853ee3c83a1eb1
@@ -105,7 +105,7 @@ entries:
     version: 0.30.0
   - apiVersion: v2
     appVersion: 0.29.0
-    created: "2026-12-17T21:52:23.918915128Z"
+    created: "2026-12-18T01:15:43.18804731Z"
     description: Argo CD Pull Integration Add-on for Open Cluster Management (Basic
       Pull Model)
     digest: 6d0e8242dc92773d08e3c79155c4fc5ba9417762908f6149af9216ed90fbc204
@@ -116,7 +116,7 @@ entries:
     version: 0.29.0
   - apiVersion: v2
     appVersion: 0.28.1
-    created: "2026-12-17T21:52:23.916943164Z"
+    created: "2026-12-18T01:15:43.187019947Z"
     description: Argo CD Pull Integration Add-on for Open Cluster Management (Basic
       Pull Model)
     digest: 1e1ccee27f52aa6f1717167c4f17edf2049910e8488eb10845373cbd95f87e5e
@@ -127,7 +127,7 @@ entries:
     version: 0.28.1
   - apiVersion: v2
     appVersion: 0.28.0
-    created: "2026-12-17T21:52:23.91581355Z"
+    created: "2026-12-18T01:15:43.186007882Z"
     description: Argo CD Pull Integration Add-on for Open Cluster Management (Basic
       Pull Model)
     digest: d43d4c7cfae576965b5f98eeecbd33d3e4ac446997bc104b55246e59ab5734fa
@@ -138,7 +138,7 @@ entries:
     version: 0.28.0
   - apiVersion: v2
     appVersion: 0.27.0
-    created: "2026-12-17T21:52:23.914447323Z"
+    created: "2026-12-18T01:15:43.184986249Z"
     description: Argo CD Pull Integration Add-on for Open Cluster Management (Basic
       Pull Model)
     digest: 7688098ca3e7ba7f6083f2548357bbd30b901a00ec3b69683a3d7bea5e27b78a
@@ -149,7 +149,7 @@ entries:
     version: 0.27.0
   - apiVersion: v2
     appVersion: 0.26.1
-    created: "2026-12-17T21:52:23.91310332Z"
+    created: "2026-12-18T01:15:43.183906888Z"
     description: Argo CD Pull Integration Add-on for Open Cluster Management (Basic
       Pull Model)
     digest: c721e8646ad152195adb82924faa36d49ea78ebbe4b84fa58bd6138f2774efa1
@@ -160,7 +160,7 @@ entries:
     version: 0.26.1
   - apiVersion: v2
     appVersion: 0.26.0
-    created: "2026-12-17T21:52:23.906834765Z"
+    created: "2026-12-18T01:15:43.1827498Z"
     description: A Helm chart for OCM Argo CD Pull Model Integration
     digest: ed8e026d66a7e30ee7f14301039710e654c7e954716d4bde5502af99fd0dae5a
     name: argocd-pull-integration
@@ -171,7 +171,7 @@ entries:
   cluster-gateway-addon-manager:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:23.921099935Z"
+    created: "2026-12-18T01:15:43.190521396Z"
     description: A Helm chart for Cluster-Gateway Addon-Manager
     digest: 2c6df961070c76f149cb1d7ce95726b0a5db2f6ce1e01c58b94e04271655108c
     name: cluster-gateway-addon-manager
@@ -181,7 +181,7 @@ entries:
     version: 1.4.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:23.920906038Z"
+    created: "2026-12-18T01:15:43.190254544Z"
     description: A Helm chart for Cluster-Gateway Addon-Manager
     digest: 0b7ecfcfc47d4f6439a8253b2d341546f22b97688b71817ec72db52d8f9e1dfb
     name: cluster-gateway-addon-manager
@@ -191,7 +191,7 @@ entries:
     version: 1.3.2
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:23.920702021Z"
+    created: "2026-12-18T01:15:43.189993823Z"
     description: A Helm chart for Cluster-Gateway Addon-Manager
     digest: 3d57b563f9ab3ed0e6f84f893d2659d42935bd22e19418778f692223b71ffc44
     name: cluster-gateway-addon-manager
@@ -201,7 +201,7 @@ entries:
     version: 1.3.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:23.920504208Z"
+    created: "2026-12-18T01:15:43.189699349Z"
     description: A Helm chart for Cluster-Gateway Addon-Manager
     digest: 072ae441a743f4f7a5e837756f69e37ba19be56f89091f7dabe642bf2e3f0419
     name: cluster-gateway-addon-manager
@@ -211,7 +211,7 @@ entries:
     version: 1.1.12
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:23.920300849Z"
+    created: "2026-12-18T01:15:43.189436805Z"
     description: A Helm chart for Cluster-Gateway Addon-Manager
     digest: ded05a89cc101123152c77289815cc3938f5b835818c8253a37db279a053560b
     name: cluster-gateway-addon-manager
@@ -222,7 +222,7 @@ entries:
   cluster-manager:
   - apiVersion: v2
     appVersion: v1.4.0
-    created: "2026-12-17T21:52:23.933040502Z"
+    created: "2026-12-18T01:15:43.210502634Z"
     description: The Cluster Manager provides the multi-cluster hub, which can manage
       Kubernetes-based clusters across data centers,  public clouds, and private clouds.
       This Helm Chart supports the installation and upgrade of ClusterManager.
@@ -240,7 +240,7 @@ entries:
     version: 1.4.0
   - apiVersion: v2
     appVersion: v1.3.1
-    created: "2026-12-17T21:52:23.93231717Z"
+    created: "2026-12-18T01:15:43.209055611Z"
     description: The Cluster Manager provides the multi-cluster hub, which can manage
       Kubernetes-based clusters across data centers,  public clouds, and private clouds.
       This Helm Chart supports the installation and upgrade of ClusterManager.
@@ -258,7 +258,7 @@ entries:
     version: 1.3.1
   - apiVersion: v2
     appVersion: v1.3.0
-    created: "2026-12-17T21:52:23.931592022Z"
+    created: "2026-12-18T01:15:43.208009239Z"
     description: The Cluster Manager provides the multi-cluster hub, which can manage
       Kubernetes-based clusters across data centers,  public clouds, and private clouds.
       This Helm Chart supports the installation and upgrade of ClusterManager.
@@ -276,7 +276,7 @@ entries:
     version: 1.3.0
   - apiVersion: v2
     appVersion: v1.2.1
-    created: "2026-12-17T21:52:23.930117737Z"
+    created: "2026-12-18T01:15:43.207331694Z"
     description: The Cluster Manager provides the multi-cluster hub, which can manage
       Kubernetes-based clusters across data centers,  public clouds, and private clouds.
       This Helm Chart supports the installation and upgrade of ClusterManager.
@@ -294,7 +294,7 @@ entries:
     version: 1.2.1
   - apiVersion: v2
     appVersion: v1.2.0
-    created: "2026-12-17T21:52:23.929351944Z"
+    created: "2026-12-18T01:15:43.206644551Z"
     description: The Cluster Manager provides the multi-cluster hub, which can manage
       Kubernetes-based clusters across data centers,  public clouds, and private clouds.
       This Helm Chart supports the installation and upgrade of ClusterManager.
@@ -312,7 +312,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: v1.1.2
-    created: "2026-12-17T21:52:23.928695784Z"
+    created: "2026-12-18T01:15:43.197992958Z"
     description: The Cluster Manager provides the multi-cluster hub, which can manage
       Kubernetes-based clusters across data centers,  public clouds, and private clouds.
       This Helm Chart supports the installation and upgrade of ClusterManager.
@@ -330,7 +330,7 @@ entries:
     version: 1.1.2
   - apiVersion: v2
     appVersion: v1.1.1
-    created: "2026-12-17T21:52:23.928031432Z"
+    created: "2026-12-18T01:15:43.197363003Z"
     description: The Cluster Manager provides the multi-cluster hub, which can manage
       Kubernetes-based clusters across data centers,  public clouds, and private clouds.
       This Helm Chart supports the installation and upgrade of ClusterManager.
@@ -348,7 +348,7 @@ entries:
     version: 1.1.1
   - apiVersion: v2
     appVersion: v1.1.0
-    created: "2026-12-17T21:52:23.927385721Z"
+    created: "2026-12-18T01:15:43.196733087Z"
     description: The Cluster Manager provides the multi-cluster hub, which can manage
       Kubernetes-based clusters across data centers,  public clouds, and private clouds.
       This Helm Chart supports the installation and upgrade of ClusterManager.
@@ -366,7 +366,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: v1.0.1
-    created: "2026-12-17T21:52:23.926703821Z"
+    created: "2026-12-18T01:15:43.196089786Z"
     description: The Cluster Manager provides the multi-cluster hub, which can manage
       Kubernetes-based clusters across data centers,  public clouds, and private clouds.
       This Helm Chart supports the installation and upgrade of ClusterManager.
@@ -384,7 +384,7 @@ entries:
     version: 1.0.1
   - apiVersion: v2
     appVersion: v1.0.0
-    created: "2026-12-17T21:52:23.92608316Z"
+    created: "2026-12-18T01:15:43.195473336Z"
     description: The Cluster Manager provides the multi-cluster hub, which can manage
       Kubernetes-based clusters across data centers,  public clouds, and private clouds.
       This Helm Chart supports the installation and upgrade of ClusterManager.
@@ -402,7 +402,7 @@ entries:
     version: 1.0.0
   - apiVersion: v2
     appVersion: v0.16.1
-    created: "2026-12-17T21:52:23.925494375Z"
+    created: "2026-12-18T01:15:43.194871804Z"
     description: The Cluster Manager provides the multi-cluster hub, which can manage
       Kubernetes-based clusters across data centers,  public clouds, and private clouds.
       This Helm Chart supports the installation and upgrade of ClusterManager.
@@ -420,7 +420,7 @@ entries:
     version: 0.16.1
   - apiVersion: v2
     appVersion: v0.16.0
-    created: "2026-12-17T21:52:23.92485318Z"
+    created: "2026-12-18T01:15:43.193958064Z"
     description: The Cluster Manager provides the multi-cluster hub, which can manage
       Kubernetes-based clusters across data centers,  public clouds, and private clouds.
       This Helm Chart supports the installation and upgrade of ClusterManager.
@@ -438,7 +438,7 @@ entries:
     version: 0.16.0
   - apiVersion: v2
     appVersion: v0.15.2
-    created: "2026-12-17T21:52:23.923668462Z"
+    created: "2026-12-18T01:15:43.192257995Z"
     description: The Cluster Manager provides the multi-cluster hub, which can manage
       Kubernetes-based clusters across data centers,  public clouds, and private clouds.
       This Helm Chart supports the installation and upgrade of ClusterManager.
@@ -456,7 +456,7 @@ entries:
     version: 0.15.2
   - apiVersion: v2
     appVersion: v0.15.1
-    created: "2026-12-17T21:52:23.922338933Z"
+    created: "2026-12-18T01:15:43.191681099Z"
     description: The Cluster Manager provides the multi-cluster hub, which can manage
       Kubernetes-based clusters across data centers,  public clouds, and private clouds.
       This Helm Chart supports the installation and upgrade of ClusterManager.
@@ -474,7 +474,7 @@ entries:
     version: 0.15.1
   - apiVersion: v2
     appVersion: v0.15.0
-    created: "2026-12-17T21:52:23.921714624Z"
+    created: "2026-12-18T01:15:43.191129872Z"
     description: The Cluster Manager provides the multi-cluster hub, which can manage
       Kubernetes-based clusters across data centers,  public clouds, and private clouds.
       This Helm Chart supports the installation and upgrade of ClusterManager.
@@ -493,7 +493,7 @@ entries:
   cluster-permission:
   - apiVersion: v2
     appVersion: 0.16.2
-    created: "2026-12-17T21:52:23.933804151Z"
+    created: "2026-12-18T01:15:43.21136646Z"
     description: A controller for managing RBAC resources to the managed clusters.
     digest: e9ccd4d754f19ffa16f1eab76691612f7ac358e9b09b53865a47785f95a78967
     name: cluster-permission
@@ -503,7 +503,7 @@ entries:
     version: 0.16.2
   - apiVersion: v2
     appVersion: 0.16.1
-    created: "2026-12-17T21:52:23.933553765Z"
+    created: "2026-12-18T01:15:43.211101451Z"
     description: A controller for managing RBAC resources to the managed clusters.
     digest: cbcee8f4299a1fa4e0bc99d2006f16608b20b43c518103c2a80393d73ec6e5bc
     name: cluster-permission
@@ -513,7 +513,7 @@ entries:
     version: 0.16.1
   - apiVersion: v2
     appVersion: 0.15.0
-    created: "2026-12-17T21:52:23.933310465Z"
+    created: "2026-12-18T01:15:43.210790055Z"
     description: A controller for managing RBAC resources to the managed clusters.
     digest: 2b20d7ca69626e358bd6e658d501b555c659d2e117e618ec527df881544ee817
     name: cluster-permission
@@ -524,7 +524,7 @@ entries:
   cluster-proxy:
   - apiVersion: v2
     appVersion: 1.1.0
-    created: "2026-12-17T21:52:23.936426352Z"
+    created: "2026-12-18T01:15:43.214280404Z"
     dependencies:
     - name: cluster-proxy-common
       repository: file://../cluster-proxy-common
@@ -538,7 +538,7 @@ entries:
     version: 0.13.0
   - apiVersion: v2
     appVersion: 1.1.0
-    created: "2026-12-17T21:52:23.935836843Z"
+    created: "2026-12-18T01:15:43.213531394Z"
     dependencies:
     - name: cluster-proxy-common
       repository: file://../cluster-proxy-common
@@ -552,7 +552,7 @@ entries:
     version: 0.12.0
   - apiVersion: v2
     appVersion: 1.1.0
-    created: "2026-12-17T21:52:23.935191167Z"
+    created: "2026-12-18T01:15:43.212805067Z"
     dependencies:
     - name: cluster-proxy-common
       repository: file://../cluster-proxy-common
@@ -566,7 +566,7 @@ entries:
     version: 0.11.0
   - apiVersion: v2
     appVersion: 1.1.0
-    created: "2026-12-17T21:52:23.934214705Z"
+    created: "2026-12-18T01:15:43.211774147Z"
     description: A Helm chart for Cluster-Proxy OCM Addon
     digest: 30128f5f211d3c3d6ab1040929e0d1ca7565869935aa60130c5b197d0481c75d
     name: cluster-proxy
@@ -576,7 +576,7 @@ entries:
     version: 0.10.0
   - apiVersion: v2
     appVersion: 1.1.0
-    created: "2026-12-17T21:52:23.940962469Z"
+    created: "2026-12-18T01:15:43.219197956Z"
     description: A Helm chart for Cluster-Proxy OCM Addon
     digest: c19cda379863d91714eecc677b75cb499aa0717c881906003db686685283d619
     name: cluster-proxy
@@ -586,7 +586,7 @@ entries:
     version: 0.9.1
   - apiVersion: v2
     appVersion: 1.1.0
-    created: "2026-12-17T21:52:23.940565235Z"
+    created: "2026-12-18T01:15:43.218731027Z"
     description: A Helm chart for Cluster-Proxy OCM Addon
     digest: 7c53808c8f979551804acf3e6c34f9538ae5a10c4575492dddcb18e5b63c16da
     name: cluster-proxy
@@ -596,7 +596,7 @@ entries:
     version: 0.9.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:23.940155292Z"
+    created: "2026-12-18T01:15:43.218338168Z"
     description: A Helm chart for Cluster-Proxy OCM Addon
     digest: 2b78d970f0d9b6512ee653b4248fe611a4a63e10f5074542e431039346e1a9c4
     name: cluster-proxy
@@ -606,7 +606,7 @@ entries:
     version: 0.8.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:23.939863564Z"
+    created: "2026-12-18T01:15:43.217965737Z"
     description: A Helm chart for Cluster-Proxy OCM Addon
     digest: 5bd779fdbd913e51c9dac1e0a4eac8d2c8c8f7bd2adf74af9eae5b4d31404c36
     name: cluster-proxy
@@ -616,7 +616,7 @@ entries:
     version: 0.7.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:23.939561513Z"
+    created: "2026-12-18T01:15:43.217215244Z"
     description: A Helm chart for Cluster-Proxy OCM Addon
     digest: 568cdab8271ab7b97919829369dc7bf63d8a907dccc394da3490f25e0169f422
     name: cluster-proxy
@@ -626,7 +626,7 @@ entries:
     version: 0.6.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:23.939210335Z"
+    created: "2026-12-18T01:15:43.216140414Z"
     description: A Helm chart for Cluster-Proxy OCM Addon
     digest: d4c7f3631323272eb19c58738c6af13f1cdea26b2efddd7b23a481267e92bd78
     name: cluster-proxy
@@ -636,7 +636,7 @@ entries:
     version: 0.5.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:23.938886188Z"
+    created: "2026-12-18T01:15:43.215782511Z"
     description: A Helm chart for Cluster-Proxy OCM Addon
     digest: fc4255ebf2bc1b57f6e87ed92755dbf218085851aacd78e37b58628c2c046485
     name: cluster-proxy
@@ -646,7 +646,7 @@ entries:
     version: 0.4.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:23.938522112Z"
+    created: "2026-12-18T01:15:43.215471786Z"
     description: A Helm chart for Cluster-Proxy OCM Addon
     digest: 68387f465d6ccdf00bb577ca964dc4a01855eceef8d017a3b7c05b5fe5dcf3ca
     name: cluster-proxy
@@ -656,7 +656,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:23.937751226Z"
+    created: "2026-12-18T01:15:43.215172002Z"
     description: A Helm chart for Cluster-Proxy OCM Addon
     digest: 5e6feaf49a5fa9633e2a1de0610dca25d0fcd09f18facf9f7f66ace19222c582
     name: cluster-proxy
@@ -666,7 +666,7 @@ entries:
     version: 0.2.2
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:23.937153688Z"
+    created: "2026-12-18T01:15:43.214886274Z"
     description: A Helm chart for Cluster-Proxy OCM Addon
     digest: 785af4af73680c42a2e8f6aa38e8115950f2238a6c27ac0e668180387fac1389
     name: cluster-proxy
@@ -676,7 +676,7 @@ entries:
     version: 0.2.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:23.936682085Z"
+    created: "2026-12-18T01:15:43.214574036Z"
     description: A Helm chart for Cluster-Proxy OCM Addon
     digest: d25d9067233582c6d86397b079f462506d846c243ee6da46348a0460d550f2eb
     name: cluster-proxy
@@ -687,7 +687,7 @@ entries:
   dummy:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:23.941139984Z"
+    created: "2026-12-18T01:15:43.219465269Z"
     description: A Helm chart for Dummy
     digest: fefb7cfb5c155630359148336a4b911aee2d9fa6813fe78a45efcf663b5cee8c
     name: dummy
@@ -697,7 +697,7 @@ entries:
     version: 1.0.2
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:23.941085345Z"
+    created: "2026-12-18T01:15:43.219383345Z"
     description: A Helm chart for Dummy
     digest: d2f94fe620aded1088e38915d53e606b69c77f980e266a2a707efe31421778f7
     name: dummy
@@ -707,7 +707,7 @@ entries:
     version: 1.0.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:23.941028949Z"
+    created: "2026-12-18T01:15:43.219298645Z"
     description: A Helm chart for Dummy
     digest: 898804b528b7f58252f0cae5087b31a69c687393c63f2df3994ca5b4cfaa6740
     name: dummy
@@ -718,7 +718,7 @@ entries:
   dynamic-scoring-framework:
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-17T21:52:23.941447836Z"
+    created: "2026-12-18T01:15:43.219774241Z"
     description: A Helm chart for Open Cluster Management Dynamic Scoring Framework
       Addon
     digest: 9171caa582c227b3aeb1e734345c75fe4977ec7ee0dc13cbf6cf1064a5cd262e
@@ -733,7 +733,7 @@ entries:
   fleetconfig-controller:
   - apiVersion: v2
     appVersion: v0.4.3
-    created: "2026-12-17T21:52:24.254044794Z"
+    created: "2026-12-18T01:15:43.538091774Z"
     description: Declarative management of OCM multi-clusters.
     digest: 73ffa7ee2211a0f4b953c777b4a6b38fc6b7eeddb621870384be9a9c106c7604
     maintainers:
@@ -745,7 +745,7 @@ entries:
     version: 0.4.3
   - apiVersion: v2
     appVersion: v0.4.2
-    created: "2026-12-17T21:52:24.249893727Z"
+    created: "2026-12-18T01:15:43.533512142Z"
     description: Declarative management of OCM multi-clusters.
     digest: aea60792bb5d1347f30ff0b918b8a6d901a254c62c0412347ad1aa7fb6c3f0e3
     maintainers:
@@ -757,7 +757,7 @@ entries:
     version: 0.4.2
   - apiVersion: v2
     appVersion: v0.4.1
-    created: "2026-12-17T21:52:24.245256115Z"
+    created: "2026-12-18T01:15:43.528775988Z"
     description: Declarative management of OCM multi-clusters.
     digest: 4769d9f79ca31d755563655ebd617e3e3edd4f1286a46dcc69f0f0dd7dfc0889
     maintainers:
@@ -769,7 +769,7 @@ entries:
     version: 0.4.1
   - apiVersion: v2
     appVersion: v0.4.0
-    created: "2026-12-17T21:52:24.240435926Z"
+    created: "2026-12-18T01:15:43.525059574Z"
     description: Declarative management of OCM multi-clusters.
     digest: 4a6f5b9cc5c0194765638fc26e25c99f276a7f3cabe47fe09c887d36703a30d8
     maintainers:
@@ -781,7 +781,7 @@ entries:
     version: 0.4.0
   - apiVersion: v2
     appVersion: v0.3.6
-    created: "2026-12-17T21:52:24.236617781Z"
+    created: "2026-12-18T01:15:43.520363207Z"
     description: Declarative management of OCM multi-clusters.
     digest: 646074558d4b5c45e437959a123edd2c161712e8b97365018ba3288a71542b78
     maintainers:
@@ -793,7 +793,7 @@ entries:
     version: 0.3.6
   - apiVersion: v2
     appVersion: v0.3.5
-    created: "2026-12-17T21:52:24.232104403Z"
+    created: "2026-12-18T01:15:43.515900972Z"
     description: Declarative management of OCM multi-clusters.
     digest: b930122f898ff5900aff6e0b855793b857efd050d8a81dd19d1c9601033f6911
     maintainers:
@@ -805,7 +805,7 @@ entries:
     version: 0.3.5
   - apiVersion: v2
     appVersion: v0.3.4
-    created: "2026-12-17T21:52:24.227883035Z"
+    created: "2026-12-18T01:15:43.512577337Z"
     description: Declarative management of OCM multi-clusters.
     digest: ced1e79da58d749450af708c3d2f319593d2d6112cb9d3a5b184f58eabc17303
     maintainers:
@@ -817,7 +817,7 @@ entries:
     version: 0.3.4
   - apiVersion: v2
     appVersion: v0.3.3
-    created: "2026-12-17T21:52:24.224427817Z"
+    created: "2026-12-18T01:15:43.508270229Z"
     description: Declarative management of OCM multi-clusters.
     digest: 36ab6d43c04c883f45f41c44a8a968538924bfed736688ed962dba2b6df1ad66
     maintainers:
@@ -829,7 +829,7 @@ entries:
     version: 0.3.3
   - apiVersion: v2
     appVersion: v0.3.2
-    created: "2026-12-17T21:52:24.219745679Z"
+    created: "2026-12-18T01:15:43.503558413Z"
     description: Declarative management of OCM multi-clusters.
     digest: 69cdc2bd2af85be14ec472f11cca2a4446cc3a652c987fac430ad30d5303dbea
     maintainers:
@@ -841,7 +841,7 @@ entries:
     version: 0.3.2
   - apiVersion: v2
     appVersion: v0.3.1
-    created: "2026-12-17T21:52:24.21515308Z"
+    created: "2026-12-18T01:15:43.49977087Z"
     description: Declarative management of OCM multi-clusters.
     digest: 18cea0f1714e5b6c5c31cddfd15523a35e5f78a2ae6374556290b7e1ad2dc19e
     maintainers:
@@ -853,7 +853,7 @@ entries:
     version: 0.3.1
   - apiVersion: v2
     appVersion: v0.3.0
-    created: "2026-12-17T21:52:24.211631792Z"
+    created: "2026-12-18T01:15:43.495702843Z"
     description: Declarative management of OCM multi-clusters.
     digest: 5b926706d46baeac50d3669e7c3f1a1303f013f00a3c5488c9c05c58b532e7f0
     maintainers:
@@ -865,7 +865,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: v0.2.5
-    created: "2026-12-17T21:52:24.207372098Z"
+    created: "2026-12-18T01:15:43.491606747Z"
     description: Declarative management of OCM multi-clusters.
     digest: b09600c94758d5d537357ffc593867755859267e7f8382e066f11d6c3ed99060
     maintainers:
@@ -877,7 +877,7 @@ entries:
     version: 0.2.5
   - apiVersion: v2
     appVersion: v0.2.4
-    created: "2026-12-17T21:52:24.20312737Z"
+    created: "2026-12-18T01:15:43.488328497Z"
     description: Declarative management of OCM multi-clusters.
     digest: 2d43cf29ddbbc4c690e0c4b757cf2072eed1deede082794f205be88280d96bdc
     maintainers:
@@ -889,7 +889,7 @@ entries:
     version: 0.2.4
   - apiVersion: v2
     appVersion: v0.2.3
-    created: "2026-12-17T21:52:24.200194938Z"
+    created: "2026-12-18T01:15:43.480330668Z"
     description: Declarative management of OCM multi-clusters.
     digest: 5e5547ee3ab2af9f92b22f3902c6698a871344ba7c4b29451b15eb7d040c5572
     maintainers:
@@ -901,7 +901,7 @@ entries:
     version: 0.2.3
   - apiVersion: v2
     appVersion: v0.2.2
-    created: "2026-12-17T21:52:24.196349912Z"
+    created: "2026-12-18T01:15:43.476241089Z"
     description: Declarative management of OCM multi-clusters.
     digest: ce418ab3d9dae389c17a91803523858374a1a2b5829e1f4d7cab4f11fd696ca1
     maintainers:
@@ -913,7 +913,7 @@ entries:
     version: 0.2.2
   - apiVersion: v2
     appVersion: v0.2.1
-    created: "2026-12-17T21:52:24.192935749Z"
+    created: "2026-12-18T01:15:43.473487847Z"
     description: Declarative management of OCM multi-clusters.
     digest: 088375eecc6994fdf4fd840ee5e06df573d73d9230b4ee27c47025e14384e1ee
     maintainers:
@@ -925,7 +925,7 @@ entries:
     version: 0.2.1
   - apiVersion: v2
     appVersion: v0.2.0
-    created: "2026-12-17T21:52:24.189018924Z"
+    created: "2026-12-18T01:15:43.469285218Z"
     description: Declarative management of OCM multi-clusters.
     digest: 0048589dfecfc5906530418abb95027903762d4511c2ff6196e66db5fb67698b
     maintainers:
@@ -937,7 +937,7 @@ entries:
     version: 0.2.0
   - apiVersion: v2
     appVersion: v0.1.9
-    created: "2026-12-17T21:52:24.1860447Z"
+    created: "2026-12-18T01:15:43.466331238Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -954,7 +954,7 @@ entries:
     version: 0.1.9
   - apiVersion: v2
     appVersion: v0.1.8
-    created: "2026-12-17T21:52:24.175194574Z"
+    created: "2026-12-18T01:15:43.455495124Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -971,7 +971,7 @@ entries:
     version: 0.1.8
   - apiVersion: v2
     appVersion: v0.1.7
-    created: "2026-12-17T21:52:24.163519901Z"
+    created: "2026-12-18T01:15:43.443702663Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -988,7 +988,7 @@ entries:
     version: 0.1.7
   - apiVersion: v2
     appVersion: v0.1.6
-    created: "2026-12-17T21:52:24.152208192Z"
+    created: "2026-12-18T01:15:43.431203038Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -1005,7 +1005,7 @@ entries:
     version: 0.1.6
   - apiVersion: v2
     appVersion: v0.1.5
-    created: "2026-12-17T21:52:24.140035346Z"
+    created: "2026-12-18T01:15:43.420363783Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -1022,7 +1022,7 @@ entries:
     version: 0.1.5
   - apiVersion: v2
     appVersion: v0.1.4
-    created: "2026-12-17T21:52:24.129699075Z"
+    created: "2026-12-18T01:15:43.409417565Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -1039,7 +1039,7 @@ entries:
     version: 0.1.4
   - apiVersion: v2
     appVersion: v0.1.3
-    created: "2026-12-17T21:52:24.11884208Z"
+    created: "2026-12-18T01:15:43.397794651Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -1056,7 +1056,7 @@ entries:
     version: 0.1.3
   - apiVersion: v2
     appVersion: v0.1.2
-    created: "2026-12-17T21:52:24.107831085Z"
+    created: "2026-12-18T01:15:43.387994288Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -1073,7 +1073,7 @@ entries:
     version: 0.1.2
   - apiVersion: v2
     appVersion: v0.1.1
-    created: "2026-12-17T21:52:24.096610015Z"
+    created: "2026-12-18T01:15:43.377584887Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -1090,7 +1090,7 @@ entries:
     version: 0.1.1
   - apiVersion: v2
     appVersion: v0.1.0
-    created: "2026-12-17T21:52:24.085582229Z"
+    created: "2026-12-18T01:15:43.366237169Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -1107,7 +1107,7 @@ entries:
     version: 0.1.0
   - apiVersion: v2
     appVersion: v0.0.14
-    created: "2026-12-17T21:52:24.002482795Z"
+    created: "2026-12-18T01:15:43.284025684Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -1124,7 +1124,7 @@ entries:
     version: 0.0.14
   - apiVersion: v2
     appVersion: v0.0.13
-    created: "2026-12-17T21:52:23.992962612Z"
+    created: "2026-12-18T01:15:43.273287705Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -1141,7 +1141,7 @@ entries:
     version: 0.0.13
   - apiVersion: v2
     appVersion: v0.0.12
-    created: "2026-12-17T21:52:23.983389627Z"
+    created: "2026-12-18T01:15:43.261938476Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -1158,7 +1158,7 @@ entries:
     version: 0.0.12
   - apiVersion: v2
     appVersion: v0.0.11
-    created: "2026-12-17T21:52:23.973544015Z"
+    created: "2026-12-18T01:15:43.253126311Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -1175,7 +1175,7 @@ entries:
     version: 0.0.11
   - apiVersion: v2
     appVersion: v0.0.10
-    created: "2026-12-17T21:52:23.962675813Z"
+    created: "2026-12-18T01:15:43.242828169Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -1192,7 +1192,7 @@ entries:
     version: 0.0.10
   - apiVersion: v2
     appVersion: v0.0.9
-    created: "2026-12-17T21:52:24.074919144Z"
+    created: "2026-12-18T01:15:43.356146056Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -1209,7 +1209,7 @@ entries:
     version: 0.0.9
   - apiVersion: v2
     appVersion: v0.0.8
-    created: "2026-12-17T21:52:24.065044976Z"
+    created: "2026-12-18T01:15:43.346053401Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -1226,7 +1226,7 @@ entries:
     version: 0.0.8
   - apiVersion: v2
     appVersion: v0.0.7
-    created: "2026-12-17T21:52:24.056041986Z"
+    created: "2026-12-18T01:15:43.337017716Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -1243,7 +1243,7 @@ entries:
     version: 0.0.7
   - apiVersion: v2
     appVersion: v0.0.6
-    created: "2026-12-17T21:52:24.047063758Z"
+    created: "2026-12-18T01:15:43.327476527Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -1260,7 +1260,7 @@ entries:
     version: 0.0.6
   - apiVersion: v2
     appVersion: v0.0.5
-    created: "2026-12-17T21:52:24.037989661Z"
+    created: "2026-12-18T01:15:43.318638769Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -1277,7 +1277,7 @@ entries:
     version: 0.0.5
   - apiVersion: v2
     appVersion: v0.0.4
-    created: "2026-12-17T21:52:24.029085453Z"
+    created: "2026-12-18T01:15:43.310284984Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -1294,7 +1294,7 @@ entries:
     version: 0.0.4
   - apiVersion: v2
     appVersion: v0.0.3
-    created: "2026-12-17T21:52:24.020394931Z"
+    created: "2026-12-18T01:15:43.30171088Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -1311,7 +1311,7 @@ entries:
     version: 0.0.3
   - apiVersion: v2
     appVersion: v0.0.2
-    created: "2026-12-17T21:52:24.011302926Z"
+    created: "2026-12-18T01:15:43.2922685Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -1328,7 +1328,7 @@ entries:
     version: 0.0.2
   - apiVersion: v2
     appVersion: v0.0.1
-    created: "2026-12-17T21:52:23.951873051Z"
+    created: "2026-12-18T01:15:43.230930557Z"
     dependencies:
     - condition: cert-manager.enabled
       name: cert-manager
@@ -1346,7 +1346,7 @@ entries:
   governance-policy-addon-controller:
   - apiVersion: v2
     appVersion: v0.21.0
-    created: "2026-12-17T21:52:24.254618216Z"
+    created: "2026-12-18T01:15:43.538751736Z"
     description: The Governance Policy Add-on Controller is a policy framework hub
       controller and is part of the Open Cluster Management project. It automates
       and manages policy add-on deployments on managed clusters.
@@ -1359,7 +1359,7 @@ entries:
     version: 0.21.0
   - apiVersion: v2
     appVersion: v0.20.1
-    created: "2026-12-17T21:52:24.25435049Z"
+    created: "2026-12-18T01:15:43.538430461Z"
     description: The Governance Policy Add-on Controller is a policy framework hub
       controller and is part of the Open Cluster Management project. It automates
       and manages policy add-on deployments on managed clusters.
@@ -1373,7 +1373,7 @@ entries:
   governance-policy-propagator:
   - apiVersion: v2
     appVersion: v0.21.0
-    created: "2026-12-17T21:52:24.25616878Z"
+    created: "2026-12-18T01:15:43.539809477Z"
     description: The Governance Policy Propagator is a policy framework hub controller
       and is part of the Open Cluster Management project. It syncs policies defined
       in user namespaces with managed cluster namespaces according to the managed
@@ -1387,7 +1387,7 @@ entries:
     version: 0.21.0
   - apiVersion: v2
     appVersion: v0.20.1
-    created: "2026-12-17T21:52:24.25512412Z"
+    created: "2026-12-18T01:15:43.539298425Z"
     description: The Governance Policy Propagator is a policy framework hub controller
       and is part of the Open Cluster Management project. It syncs policies defined
       in user namespaces with managed cluster namespaces according to the managed
@@ -1402,7 +1402,7 @@ entries:
   klusterlet:
   - apiVersion: v2
     appVersion: v1.4.0
-    created: "2026-12-17T21:52:24.268186566Z"
+    created: "2026-12-18T01:15:43.551613559Z"
     description: The Klusterlet provides the registration to the Hub clusters as a
       managed cluster. This operator supports the installation and upgrade of Klusterlet.
     digest: 8ed1584aa47d4841c95f8ef4bb6eeb79ad64cb5836c4491c922e10afb9d766e9
@@ -1419,7 +1419,7 @@ entries:
     version: 1.4.0
   - apiVersion: v2
     appVersion: v1.3.1
-    created: "2026-12-17T21:52:24.267526526Z"
+    created: "2026-12-18T01:15:43.550941464Z"
     description: The Klusterlet provides the registration to the Hub clusters as a
       managed cluster. This operator supports the installation and upgrade of Klusterlet.
     digest: c99277a0ff98e41f3b701a3d6e5d00c068f7b6998b71e068df4668e623a7dd01
@@ -1436,7 +1436,7 @@ entries:
     version: 1.3.1
   - apiVersion: v2
     appVersion: v1.3.0
-    created: "2026-12-17T21:52:24.266884272Z"
+    created: "2026-12-18T01:15:43.550293515Z"
     description: The Klusterlet provides the registration to the Hub clusters as a
       managed cluster. This operator supports the installation and upgrade of Klusterlet.
     digest: 6b3a4c0359781d6e2d17139ec55c156df39d804c169577f0661684740d763b37
@@ -1453,7 +1453,7 @@ entries:
     version: 1.3.0
   - apiVersion: v2
     appVersion: v1.2.1
-    created: "2026-12-17T21:52:24.266213605Z"
+    created: "2026-12-18T01:15:43.549621009Z"
     description: The Klusterlet provides the registration to the Hub clusters as a
       managed cluster. This operator supports the installation and upgrade of Klusterlet.
     digest: dd001cc7f8a68edcc717255ec371581da7b5546f581ad54f68cdd8201fb89de7
@@ -1470,7 +1470,7 @@ entries:
     version: 1.2.1
   - apiVersion: v2
     appVersion: v1.2.0
-    created: "2026-12-17T21:52:24.265458651Z"
+    created: "2026-12-18T01:15:43.548968711Z"
     description: The Klusterlet provides the registration to the Hub clusters as a
       managed cluster. This operator supports the installation and upgrade of Klusterlet.
     digest: b207d801202843adc56444473599b16be8ce016534175d8febe51484ffae5da7
@@ -1487,7 +1487,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: v1.1.3
-    created: "2026-12-17T21:52:24.264795843Z"
+    created: "2026-12-18T01:15:43.54828761Z"
     description: The Klusterlet provides the registration to the Hub clusters as a
       managed cluster. This operator supports the installation and upgrade of Klusterlet.
     digest: 8d216aa0aca21d0ad070664c850a698786113a9aeb9551b25cba55cf73367a79
@@ -1504,7 +1504,7 @@ entries:
     version: 1.1.3
   - apiVersion: v2
     appVersion: v1.1.2
-    created: "2026-12-17T21:52:24.264091529Z"
+    created: "2026-12-18T01:15:43.547514895Z"
     description: The Klusterlet provides the registration to the Hub clusters as a
       managed cluster. This operator supports the installation and upgrade of Klusterlet.
     digest: f9b458b855abb45570801ec1bdd55682a09c7d942171aafc60097b348ef4e3d6
@@ -1521,7 +1521,7 @@ entries:
     version: 1.1.2
   - apiVersion: v2
     appVersion: v1.1.1
-    created: "2026-12-17T21:52:24.262961527Z"
+    created: "2026-12-18T01:15:43.546716533Z"
     description: The Klusterlet provides the registration to the Hub clusters as a
       managed cluster. This operator supports the installation and upgrade of Klusterlet.
     digest: c72c06e64d4c9866db5b519cd8cb80ac00086e2f1e26dbdfc8e2cf6c9f231b31
@@ -1538,7 +1538,7 @@ entries:
     version: 1.1.1
   - apiVersion: v2
     appVersion: v1.1.0
-    created: "2026-12-17T21:52:24.261565494Z"
+    created: "2026-12-18T01:15:43.545648688Z"
     description: The Klusterlet provides the registration to the Hub clusters as a
       managed cluster. This operator supports the installation and upgrade of Klusterlet.
     digest: f42c27133bf248112c82ffdc8e995de8d25ec158cae17eff06bdaf9ac3257171
@@ -1555,7 +1555,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: v1.0.1
-    created: "2026-12-17T21:52:24.260926979Z"
+    created: "2026-12-18T01:15:43.544103708Z"
     description: The Klusterlet provides the registration to the Hub clusters as a
       managed cluster. This operator supports the installation and upgrade of Klusterlet.
     digest: e6defc5b739e25f230639303cfa39c7cbb2c51c682f02e598551edb6d9d2e44a
@@ -1572,7 +1572,7 @@ entries:
     version: 1.0.1
   - apiVersion: v2
     appVersion: v1.0.0
-    created: "2026-12-17T21:52:24.260328803Z"
+    created: "2026-12-18T01:15:43.54348257Z"
     description: The Klusterlet provides the registration to the Hub clusters as a
       managed cluster. This operator supports the installation and upgrade of Klusterlet.
     digest: d69fbdfb73ce0ea19882a46f09153b2b363d21d8c1ecdae217f6cef0207d864d
@@ -1589,7 +1589,7 @@ entries:
     version: 1.0.0
   - apiVersion: v2
     appVersion: v0.16.1
-    created: "2026-12-17T21:52:24.259729465Z"
+    created: "2026-12-18T01:15:43.542818229Z"
     description: The Klusterlet provides the registration to the Hub clusters as a
       managed cluster. This operator supports the installation and upgrade of Klusterlet.
     digest: eb55c9dfde921620988238c6d74962b357d54b02d71221b1c9f6b403c1f5c2cf
@@ -1606,7 +1606,7 @@ entries:
     version: 0.16.1
   - apiVersion: v2
     appVersion: v0.16.0
-    created: "2026-12-17T21:52:24.259135549Z"
+    created: "2026-12-18T01:15:43.542237667Z"
     description: The Klusterlet provides the registration to the Hub clusters as a
       managed cluster. This operator supports the installation and upgrade of Klusterlet.
     digest: a6666724fe803ffce6386316d4d7f8d3b101798747318d6dc1ad1c44ab8d1113
@@ -1623,7 +1623,7 @@ entries:
     version: 0.16.0
   - apiVersion: v2
     appVersion: v0.15.2
-    created: "2026-12-17T21:52:24.25851102Z"
+    created: "2026-12-18T01:15:43.541615015Z"
     description: The Klusterlet provides the registration to the Hub clusters as a
       managed cluster. This operator supports the installation and upgrade of Klusterlet.
     digest: ee94744a9a296ad149df2381797194859a1584a0825091b36023d35c3bf90691
@@ -1640,7 +1640,7 @@ entries:
     version: 0.15.2
   - apiVersion: v2
     appVersion: v0.15.1
-    created: "2026-12-17T21:52:24.257922766Z"
+    created: "2026-12-18T01:15:43.541048308Z"
     description: The Klusterlet provides the registration to the Hub clusters as a
       managed cluster. This operator supports the installation and upgrade of Klusterlet.
     digest: e58a9ab160ea5e1ab5d38d89a281c02997a96ca958cb7189d5a93f387b1645cd
@@ -1657,7 +1657,7 @@ entries:
     version: 0.15.1
   - apiVersion: v2
     appVersion: v0.15.0
-    created: "2026-12-17T21:52:24.257318562Z"
+    created: "2026-12-18T01:15:43.540461664Z"
     description: The Klusterlet provides the registration to the Hub clusters as a
       managed cluster. This operator supports the installation and upgrade of Klusterlet.
     digest: c6b03710f78b25d926904a23fb6ff6249ee04ca0160bc5628a35bac345833a8c
@@ -1675,7 +1675,7 @@ entries:
   kueue-addon:
   - apiVersion: v2
     appVersion: 0.21.0
-    created: "2026-12-17T21:52:24.270292445Z"
+    created: "2026-12-18T01:15:43.554026322Z"
     description: A Helm chart for Open Cluster Management Kueue Addon
     digest: 5fb1a4db95f28375224e8656e80c6505a34c882f587184437ad8eed892b4bbf2
     maintainers:
@@ -1690,7 +1690,7 @@ entries:
     version: 0.1.6
   - apiVersion: v2
     appVersion: 0.11.9
-    created: "2026-12-17T21:52:24.268950871Z"
+    created: "2026-12-18T01:15:43.553540638Z"
     description: A Helm chart for Open Cluster Management Kueue Addon
     digest: 7e2fe14083174dc10d8e67ab0b561d40202ae8391958ad0a2423c84ae98431f9
     maintainers:
@@ -1703,7 +1703,7 @@ entries:
     version: 0.1.4
   - apiVersion: v2
     appVersion: 0.9.0
-    created: "2026-12-17T21:52:24.26864053Z"
+    created: "2026-12-18T01:15:43.552822327Z"
     description: A Helm chart for Open Cluster Management Kueue Addon
     digest: f945bf0f852e31b4e4627c8cf59a75b9f7e3d7a762a01f55e23a2eb93fcafefe
     maintainers:
@@ -1716,7 +1716,7 @@ entries:
     version: 0.1.2
   - apiVersion: v2
     appVersion: 0.9.0
-    created: "2026-12-17T21:52:24.268413735Z"
+    created: "2026-12-18T01:15:43.5521933Z"
     description: A Helm chart for Open Cluster Management Kueue Addon
     digest: 1148138867724ad8a3073a5546798f75707486ca7db0d0d82ef75424b2b72a63
     maintainers:
@@ -1730,7 +1730,7 @@ entries:
   managed-serviceaccount:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:24.271722358Z"
+    created: "2026-12-18T01:15:43.55538017Z"
     dependencies:
     - name: managed-serviceaccount-common
       repository: file://../managed-serviceaccount-common
@@ -1744,7 +1744,7 @@ entries:
     version: 0.12.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:24.271171615Z"
+    created: "2026-12-18T01:15:43.55486447Z"
     dependencies:
     - name: managed-serviceaccount-common
       repository: file://../managed-serviceaccount-common
@@ -1758,7 +1758,7 @@ entries:
     version: 0.11.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:24.270666475Z"
+    created: "2026-12-18T01:15:43.554318482Z"
     description: A Helm chart for Managed ServiceAccount Addon
     digest: ddd8b7da55667b534102397abd2e61988f9ead8a0e97b942731f869ed0b06dbf
     name: managed-serviceaccount
@@ -1768,7 +1768,7 @@ entries:
     version: 0.10.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:24.273525921Z"
+    created: "2026-12-18T01:15:43.557423195Z"
     description: A Helm chart for Managed ServiceAccount Addon
     digest: 716e092aef284697455d214f1d113e70715e7b6223021c4dd8190666f3b24775
     name: managed-serviceaccount
@@ -1778,7 +1778,7 @@ entries:
     version: 0.9.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:24.273299397Z"
+    created: "2026-12-18T01:15:43.557172013Z"
     description: A Helm chart for Managed ServiceAccount Addon
     digest: 55fdd5fcaf4e6200de38d762d54498736ad115baed1589632d4f04cc178c9cf4
     name: managed-serviceaccount
@@ -1788,7 +1788,7 @@ entries:
     version: 0.8.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:24.273043927Z"
+    created: "2026-12-18T01:15:43.556897786Z"
     description: A Helm chart for Managed ServiceAccount Addon
     digest: 4098eb2ca2183f12cfd7d1d5f0b7cc0b27b187908f335bf8afabdf6a7eb52b92
     name: managed-serviceaccount
@@ -1798,7 +1798,7 @@ entries:
     version: 0.7.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:24.272807731Z"
+    created: "2026-12-18T01:15:43.55661279Z"
     description: A Helm chart for Managed ServiceAccount Addon
     digest: 621a11faa6425e816fd3e598b126d247992f69b970f5493ac2228b4fd2486d63
     name: managed-serviceaccount
@@ -1808,7 +1808,7 @@ entries:
     version: 0.6.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:24.27258829Z"
+    created: "2026-12-18T01:15:43.556363471Z"
     description: A Helm chart for Managed ServiceAccount Addon
     digest: 339e5985deeb398aed786e9ebbf005efff5619313d485576a6109c2c4f7a62f3
     name: managed-serviceaccount
@@ -1818,7 +1818,7 @@ entries:
     version: 0.5.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:24.272358209Z"
+    created: "2026-12-18T01:15:43.556101768Z"
     description: A Helm chart for Managed ServiceAccount Addon
     digest: bdb70e7105081f3f163ce743ed2cbc6487f5a885537c316e026f6f3000101241
     name: managed-serviceaccount
@@ -1828,7 +1828,7 @@ entries:
     version: 0.4.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:24.272111838Z"
+    created: "2026-12-18T01:15:43.555814738Z"
     description: A Helm chart for Managed ServiceAccount Addon
     digest: a6adc57fd7f346b4f159534b697e6df8cc52270adbcdb2c3c0d6dbd08b466638
     name: managed-serviceaccount
@@ -1838,7 +1838,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:24.271922629Z"
+    created: "2026-12-18T01:15:43.555601907Z"
     description: A Helm chart for Managed ServiceAccount Addon
     digest: 880b1eb6cc381f7b110f3b6295017e9677f972293f2879c87d25fac0eb20b7e6
     name: managed-serviceaccount
@@ -1849,7 +1849,7 @@ entries:
   multicluster-controlplane:
   - apiVersion: v2
     appVersion: 0.8.0
-    created: "2026-12-17T21:52:24.276562919Z"
+    created: "2026-12-18T01:15:43.561575942Z"
     description: A Helm chart for multicluster-controlplane
     digest: 4226695f31a7ad14788210635343a8b85ea5d5aca3270c4b7b06af1a3745138d
     name: multicluster-controlplane
@@ -1859,7 +1859,7 @@ entries:
     version: 0.8.0
   - apiVersion: v2
     appVersion: 0.7.0
-    created: "2026-12-17T21:52:24.275883282Z"
+    created: "2026-12-18T01:15:43.561227145Z"
     description: A Helm chart for multicluster-controlplane
     digest: 801263d69824464d0a684cb2f371f8dd5e97d0ca49f04a0e8c3f2e09acc1fb7f
     name: multicluster-controlplane
@@ -1869,7 +1869,7 @@ entries:
     version: 0.7.0
   - apiVersion: v2
     appVersion: 0.6.0
-    created: "2026-12-17T21:52:24.275069721Z"
+    created: "2026-12-18T01:15:43.560821041Z"
     description: A Helm chart for multicluster-controlplane
     digest: fa3acb79be9fc2ef45858dc2f25e232d8b2e5db14924ae6f1f43ff173bb85b05
     name: multicluster-controlplane
@@ -1879,7 +1879,7 @@ entries:
     version: 0.6.0
   - apiVersion: v2
     appVersion: 0.5.0
-    created: "2026-12-17T21:52:24.274695297Z"
+    created: "2026-12-18T01:15:43.559779461Z"
     description: A Helm chart for multicluster-controlplane
     digest: d2a2595a87f58f32b35e9279c4eef823391c0a8049eaf783f45397af267cbccd
     name: multicluster-controlplane
@@ -1889,7 +1889,7 @@ entries:
     version: 0.5.0
   - apiVersion: v2
     appVersion: 0.4.0
-    created: "2026-12-17T21:52:24.274408469Z"
+    created: "2026-12-18T01:15:43.55890265Z"
     description: A Helm chart for multicluster-controlplane
     digest: 82ee5c057ccad33901d3107442a3957197234e7b805ce21f890c4204378165b9
     name: multicluster-controlplane
@@ -1899,7 +1899,7 @@ entries:
     version: 0.4.0
   - apiVersion: v2
     appVersion: 0.3.0
-    created: "2026-12-17T21:52:24.274110356Z"
+    created: "2026-12-18T01:15:43.558428567Z"
     description: A Helm chart for multicluster-controlplane
     digest: f21669702d42278b01b2935b9279228f834a54e28fe688739940ae2081c1efc3
     name: multicluster-controlplane
@@ -1909,7 +1909,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-12-17T21:52:24.273785373Z"
+    created: "2026-12-18T01:15:43.557779826Z"
     description: A Helm chart for multicluster-controlplane
     digest: db7ec3ef3eafeb20fe3f02db8792774981cd8c686816f1e6509d1ed05ac9e1a1
     name: multicluster-controlplane
@@ -1920,7 +1920,7 @@ entries:
   multicluster-mesh:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:24.276927621Z"
+    created: "2026-12-18T01:15:43.561995822Z"
     description: A Helm chart for Multicluster Service Mesh OCM Addon
     digest: 9b2bdcadadc2c42bb8a31eb0b8dd9367089ee7064ed5dd97dc7aea297f6503f5
     name: multicluster-mesh
@@ -1930,7 +1930,7 @@ entries:
     version: 0.0.2
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:24.276764034Z"
+    created: "2026-12-18T01:15:43.561781328Z"
     description: A Helm chart for Multicluster Service Mesh OCM Addon
     digest: d32797c95f6c2b1f97938131373ee2955669e62523ce4ca2e40e486f05537fd7
     name: multicluster-mesh
@@ -1941,7 +1941,7 @@ entries:
   resource-usage-collect-addon:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-17T21:52:24.27715997Z"
+    created: "2026-12-18T01:15:43.562249339Z"
     description: A Helm chart for the Open Cluster Management resource-usage-collect-addon
     digest: fe9ecac34f7a6e7c891c424a18d5b01f6bf4cd3adef48689544dd2e881593ac7
     keywords:
@@ -1957,4 +1957,4 @@ entries:
     urls:
     - https://open-cluster-management.io/helm-charts/resource-usage-collect-addon-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-17T21:52:23.795407398Z"
+generated: "2026-12-18T01:15:43.061616441Z"
